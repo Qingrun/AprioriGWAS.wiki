@@ -13,14 +13,3 @@ in all copies or substantial portions of the Software.
 
 # How to run AprioriGWAS
 java -jar AprioriGWAS_2019.jar [function]
-Supported functions:
-	tped2csv
-	importhdf5
-	SingleMarkerTest
-	SNP4Permutaton
-	PreparePermute
-	Permutation
-	Threshold
-	Thresholdtable
-	Apriori
-	Getpattern
